@@ -1,8 +1,12 @@
 <template>
   <q-page padding>
     <div class="q-ma-sm">
-      <div class="text-h3 text-weight-bold">Обзор отчисляемости</div>
-      <div class="text-subtitle1 text-grey-7">Общая статистика и ключевые показатели студентов</div>
+      <div class="text-h3 text-weight-bold">Аналитика</div>
+      <div class="text-subtitle1 text-grey-7">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita deserunt a eligendi! Et
+        dolore quia officia veritatis illum aliquam deleniti omnis perspiciatis! Debitis consequatur
+        magni aliquam ad ipsum animi veritatis.
+      </div>
     </div>
     <div>
       <span class="text-h6 text-grey-7">KPI</span>
