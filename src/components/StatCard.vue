@@ -1,5 +1,5 @@
 <template>
-  <q-card class="stat-card">
+  <q-card bordered class="full-height">
     <q-card-section>
       <div class="row items-center justify-between">
         <span class="text-subtitle2">

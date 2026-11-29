@@ -33,7 +33,7 @@
     <!-- СТРОКА ВИДЖЕТОВ 2 -->
     <!-- отчисляемость по грууппам, возрасту -->
     <div class="row q-col-gutter-md">
-      <div class="q-mt-lg col-4 col-md-4">
+      <div class="q-mt-lg col-12 col-md-4">
         <DropoutBar
           title="Статистика по возрастным группам"
           :categories="ages"

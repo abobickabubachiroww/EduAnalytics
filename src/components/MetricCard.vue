@@ -1,5 +1,5 @@
 <template>
-  <q-card class="metrics-card">
+  <q-card bordered class="full-height">
     <q-card-section class="q-pa-sm">
       <div class="row items-center justify-between">
         <span class="text-subtitle2 q-mb-none">

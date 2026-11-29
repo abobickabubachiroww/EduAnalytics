@@ -1,5 +1,5 @@
 <template>
-  <q-card class="risk-card">
+  <q-card bordered class="full-height">
     <q-card-section class="">
       <div class="text-h6 text-center text-weight-bold">Ключевые факторы риска</div>
     </q-card-section>

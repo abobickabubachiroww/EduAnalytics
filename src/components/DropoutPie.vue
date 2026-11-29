@@ -1,5 +1,5 @@
 <template>
-  <q-card class="dropout-pie">
+  <q-card bordered class="full-height">
     <div class="q-ma-sm">
       <v-chart :option="option" style="height: 400px" autoresize />
     </div>
