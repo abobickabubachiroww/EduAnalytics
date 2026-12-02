@@ -7,6 +7,10 @@
       <div class="text-subtitle1 text-grey-7">
         Введите характеристики студента для определения вероятности его отчисления.
       </div>
+      <div class="text-caption text-grey-7">
+        Используется для анализа изменения статуса риска студента путем изменения параметров. Данные
+        не сохраняются в базе данных.
+      </div>
     </div>
 
     <!-- Форма -->
@@ -23,6 +27,7 @@
 
           <q-card-section>
             <div class="text-h4 text-weight-bold text-center">XX%</div>
+            <div class="text-h6 text-weight-bold">Рекомендации по сохранению студента:</div>
           </q-card-section>
         </q-card>
       </div>

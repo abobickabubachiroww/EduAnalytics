@@ -1,6 +1,6 @@
 <template>
   <q-layout view="hHh lpr fff">
-    <!-- хедер -->
+    <!-- Хедер -->
     <q-header reveal elevated class="bg-page-dark text-white" height-hint="98">
       <q-toolbar>
         <div class="row items-center no-wrap">
@@ -9,16 +9,17 @@
         </div>
       </q-toolbar>
 
+      <!-- Савигация -->
       <q-tabs align="left">
         <q-route-tab to="/" label="Главная" />
         <q-route-tab to="/students" label="Студенты" />
-        <q-route-tab to="/analytics" label="Аналитика" />
+        <q-route-tab to="/warning" label="Риски" />
         <q-route-tab to="/predictions" label="Прогнозирование" />
         <q-route-tab to="/datasets" label="Наборы данных" />
-        <q-route-tab to="/model" label="Модель" />
       </q-tabs>
     </q-header>
 
+    <!-- Страница -->
     <q-page-container>
       <router-view />
     </q-page-container>

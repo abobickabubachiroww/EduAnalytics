@@ -12,8 +12,8 @@ const routes = [
         component: () => import('@/pages/StudentsPage.vue'),
       },
       {
-        path: 'analytics',
-        component: () => import('@/pages/AnalyticsPage.vue'),
+        path: 'warning',
+        component: () => import('@/pages/WarningPage.vue'),
       },
       {
         path: 'predictions',
@@ -23,14 +23,6 @@ const routes = [
         path: 'datasets',
         component: () => import('@/pages/DatasetsPage.vue'),
       },
-      {
-        path: 'model',
-        component: () => import('@/pages/ModelPage.vue'),
-      },
-      // {
-      //   path: 'students/:id',
-      //   component: () => import('@/pages/StudentDetailsPage.vue'),
-      // },
     ],
   },
 
